@@ -16,6 +16,18 @@ Chase view behind a small prop plane over a seeded valley: snow-capped hills, pi
 
 Deterministic: `?seed=N` rebuilds the same valley, and the simulation runs in fixed 1/60 s steps. No network, no libraries — plain ES modules and one canvas.
 
+## Screenshots
+
+Real captures of the game running in a desktop browser:
+
+![Start screen](screenshots/1-start.jpg)
+
+![Flying the course](screenshots/2-play.jpg)
+
+![Final approach](screenshots/3-approach.jpg)
+
+![Landed at Sky Harbor](screenshots/4-landed.jpg)
+
 ## Run it
 
 ```sh
